@@ -1,0 +1,11 @@
+
+RAGenv/
+
+.env
+
+__pycache__/
+*.py[cod]
+
+.vscode/
+
+faiss_index/
